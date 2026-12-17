@@ -14,7 +14,8 @@ review and test what is produced, and I am responsible for what runs.
 
 ---
 
-<img src="https://raw.githubusercontent.com/lolfr/adeona/main/docs/icon/icon.png" width="20" align="top"> **[Adeona](https://github.com/lolfr/adeona)** — keeps your Mac's WireGuard tunnel on the best connection, and brings it home.
+<img src="https://raw.githubusercontent.com/lolfr/adeona/main/docs/icon/icon.png" width="60" align="top"> **[Adeona](https://github.com/lolfr/adeona)**
+macOS menu-bar app that keeps a WireGuard tunnel on the best connection (Ethernet, Wi-Fi, iPhone), fails over without dropping sessions and brings it home. Swift, SwiftUI, Network Extension, patched wireguard-go.
 
 ---
 
