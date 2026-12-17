@@ -14,6 +14,10 @@ review and test what is produced, and I am responsible for what runs.
 
 ---
 
+<img src="https://raw.githubusercontent.com/lolfr/adeona/main/docs/icon/icon.png" width="20" align="top"> **[Adeona](https://github.com/lolfr/adeona)** — keeps your Mac's WireGuard tunnel on the best connection, and brings it home.
+
+---
+
 #### Measuring LLMs before trusting them
 
 | Repository | What it shows |
