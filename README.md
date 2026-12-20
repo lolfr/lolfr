@@ -48,7 +48,6 @@ review and test what is produced, and I am responsible for what runs.
 
 #### Small tools
 
-[nethealth](https://github.com/lolfr/nethealth) (macOS per-interface network health) ·
 [mln-vault](https://github.com/lolfr/mln-vault) (local-AI media archive) ·
 [refurb-watcher](https://github.com/lolfr/refurb-watcher)
 
